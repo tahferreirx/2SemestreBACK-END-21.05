@@ -28,12 +28,6 @@ public class Tarefas {
 	
 	private String status;
 	
-	private String email;
-	
-	private String telefone;
-	
-	private String turma;
-	
 
 }
 
